@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pipeline-playground
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: pipeline-playground
+  template:
+    metadata:
+      labels:
+        app: pipeline-playground
+    spec:
+      containers:
+        - name: pipeline-playground
+          image: placeholder/image:v1-0
+          ports:
+            - containerPort: 80

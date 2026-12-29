@@ -1,0 +1,17 @@
+name: ZiCON DevCloud Deploy
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  frontend:
+    uses: AbdulHadi-Toratto/zicon-pipeline-templates/.github/workflows/reusable-frontend-gitops.yml@main
+    with:
+      app_name: pipeline-playground
+      working_directory: '.'
+      docker_image: abdulhadi3906/pipeline-playground
+      k8s_manifest_path: kubernetes/deployment.yml
+      argocd_app_name: pipeline-playground
+    secrets: inherit
