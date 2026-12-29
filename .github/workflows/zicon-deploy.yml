@@ -7,7 +7,7 @@ on:
 
 jobs:
   frontend:
-    uses: AbdulHadi-Toratto/zicon-pipeline-templates/.github/workflows/reusable-frontend-gitops.yml@main
+    uses: AbdulHadi-Toratto/zicon-pipeline-templates/.github/Workflows/reusable-frontend-gitops.yml@main
     with:
       app_name: pipeline-playground
       working_directory: '.'
