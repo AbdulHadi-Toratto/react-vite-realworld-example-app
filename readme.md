@@ -1,4 +1,4 @@
-# Pipeline Playground
+# Pipeline Playground !!
 
 A small, self-contained React + Vite app for trying CI/CD pipeline stages. The page has a local SVG illustration and a button that simulates install, test, build, and deploy—no API, external image, or font services required.
 
